@@ -1,0 +1,34 @@
+# Wycinanka
+
+> A free Polish course for English speakers, from complete beginner to B1: 96 short lessons in 31 units, spaced review, listening, speaking and reading. No adverts, no email address needed and no tracking.
+
+Wycinanka (pronounced vi-chi-NAN-ka, the Polish folk art of paper cutting) runs at polish.saluki.cloud on phones and computers, installs as an app and works offline. Learners can use it as a guest or pick a username to sync progress across devices, and can export or delete their data at any time.
+
+- **Course:** the alphabet to B1, covering the seven cases, verb aspect, past and future tenses, the conditional and everyday situations. Lessons take about ten minutes and end with a dialogue answered by ear.
+- **Review:** FSRS spaced repetition (the algorithm behind Anki) for words, sentences and grammar rules, weighted towards mistakes.
+- **Also:** the 500 most frequent words, eight graded reading texts (A1 to B1), 72 picture flashcards, speaking practice checked by speech recognition, a pronunciation guide with minimal pairs, a grammar reference with a declension explorer, a phrasebook, a placement check and short articles on Polish culture and history.
+- Every Polish text has recordings in a man's and a woman's voice.
+- Open source under the MIT licence. Built with React, Vite, Hono on Cloudflare Workers, D1 and Durable Objects.
+
+The site is a single-page app: its pages need JavaScript. The Markdown documents below describe it in full.
+
+## Docs
+
+- [README](https://github.com/iSaluki/wycinanka/blob/main/README.md): what the course offers, with screenshots
+- [Features](https://github.com/iSaluki/wycinanka/blob/main/docs/FEATURES.md): every feature in detail
+
+## App
+
+- [Home](https://polish.saluki.cloud/): start or continue learning
+- [Course](https://polish.saluki.cloud/learn): units and lessons
+- [Review](https://polish.saluki.cloud/review): spaced-repetition review
+- [Reading](https://polish.saluki.cloud/reading): graded texts
+- [Grammar](https://polish.saluki.cloud/grammar): cases, declensions and lesson notes
+- [Sounds](https://polish.saluki.cloud/sounds): alphabet and pronunciation
+- [Culture](https://polish.saluki.cloud/culture): Polish traditions and history
+- [Placement check](https://polish.saluki.cloud/placement): start at your own level
+
+## Optional
+
+- [Source code](https://github.com/iSaluki/wycinanka)
+- [Developing](https://github.com/iSaluki/wycinanka/blob/main/docs/DEVELOPING.md): how to run and deploy it
